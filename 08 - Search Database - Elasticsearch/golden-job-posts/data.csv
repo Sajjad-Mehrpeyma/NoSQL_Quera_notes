@@ -1,0 +1,144 @@
+id,title,city,collaboration_type,level,offers_remote,minimum_salary,maximum_salary,hit_count
+22052,توسعه‌دهنده فول استک (دات نت),تهران,full-time,senior,false,20000000,30000000,26
+22050,توسعه‌دهنده Back-end,تهران,full-time,senior,false,30000000,40000000,48
+22046,طراح UI/UX,اردبیل,full-time,junior,true,,,131
+22045,برنامه‌نویس C++,تهران,full-time,senior,false,,,106
+22044,مهندس تحلیل و توسعه فرایند,تهران,full-time,junior,false,,,60
+22043,برنامه‌نویس C++,اصفهان,full-time,junior,false,,,128
+22041,کارشناس استقرار و پشتیبانی,تهران,full-time,senior,false,,,53
+22034,Senior PHP Developer(Laravel),تهران,full-time,senior,false,,,110
+22033,Senior Front-end Developer(React.js),تهران,full-time,senior,false,,,152
+22032,Database Administrator,تهران,full-time,senior,false,,,66
+22028,کارشناس تست نرم‌افزار,تهران,full-time,junior,false,,,111
+22026,برنامه‌نویس Front-end,اصفهان,full-time,senior,false,,,145
+22025,برنامه‌نویس پایتون (Django),اصفهان,full-time,senior,false,,,210
+22024,کارشناس سخت افزار,تهران,full-time,junior,false,,,76
+22023,Linux System Administrator,تهران,full-time,junior,false,,,130
+22021,برنامه‌نویس PHP - Laravel,شیراز,full-time,senior,false,,,106
+22019,برنامه‌نویس ویندوز,تهران,full-time,senior,false,,,102
+22018,AI Specialist,اصفهان,full-time,junior,false,12000000,18000000,283
+22017,کارآموز Front-end,تهران,full-time,intern,false,,,673
+22016,PHP Developer,تهران,full-time,junior,false,,,135
+22012,برنامه‌نویس ارشد پایتون,تهران,full-time,senior,false,40000000,50000000,667
+22010,"توسعه‌دهنده Full Stack (Vue.js, Node.js)",اصفهان,full-time,junior,false,,,131
+22006,برنامه‌نویس PHP (تبریز),تبریز,full-time,junior,false,4000000,6000000,109
+22005,برنامه‌نویس Front-end (تبریز),تبریز,full-time,junior,false,3000000,4000000,289
+22004,برنامه‌نویس ارشد PHP) Full-Stack-تبریز),تبریز,full-time,senior,false,,,86
+22000,برنامه‌نویس Front-end,شهرکرد,full-time,junior,false,,,168
+21998,طراح سایت (WordPress),شهرکرد,full-time,junior,false,,,108
+21997,مدیر فنی (CTO),شهرکرد,full-time,senior,false,,,84
+21995,توسعه‌دهنده Back-end,اصفهان,full-time,senior,false,,,138
+21994,کارشناس IT,تهران,full-time,junior,false,,,128
+21993,پشتیبان فنی نرم افزار,تهران,full-time,junior,false,,,105
+21992,کارآموز Mainframe,تهران,full-time,intern,false,,,292
+21991,کارآموز DevOps,تهران,full-time,intern,false,,,425
+21990,کارآموز جاوا,تهران,full-time,intern,false,,,340
+21987,توسعه‌دهنده ++C,تهران,full-time,senior,false,,,203
+21986,برنامه‌نویس ارشد Front-end,تهران,full-time,senior,false,,,217
+21985,توسعه‌دهنده ارشد جاوا(Java),تهران,full-time,senior,false,,,156
+21984,برنامه‌نویس Golang,تهران,full-time,senior,false,,,242
+21983,برنامه‌نویس .NET (مشهد),مشهد,full-time,senior,false,,,115
+21982,برنامه‌نویس .NET (اصفهان),اصفهان,full-time,senior,false,,,144
+21981,برنامه‌نویس NET.,تهران,full-time,junior,false,,,247
+21980,برنامه‌نویس React,تهران,project-based,junior,true,10000000,18000000,920
+21975,توسعه‌دهنده Front-end,تهران,project-based,junior,false,10000000,12000000,636
+21964,برنامه‌نویس NET. در تبریز,تبریز,full-time,junior,false,,,185
+21963,برنامه‌نویس وب در تبریز,تبریز,full-time,junior,false,,,212
+21962,برنامه‌نویس PHP(امریه سربازی),تهران,full-time,junior,false,,,325
+21960,برنامه‌نویس (Angular) Front-end,تهران,full-time,junior,false,,,228
+21959,برنامه‌نویس NET.,تهران,full-time,junior,false,,,257
+21958,Angular Developer,مشهد,full-time,senior,false,,,158
+21947,Front-end Engineer,تهران,full-time,junior,true,,,812
+21945,Software Engineer / Back-end Developer,تهران,full-time,junior,true,,,1228
+21940,کارشناس تست نرم افزار,تهران,full-time,senior,false,,,166
+21939,Flutter Developer,تهران,full-time,senior,false,,,250
+21937,برنامه‌نویس .NET,تهران,full-time,junior,false,,,383
+21933,برنامه‌نویس NextJS) Front-end),اردبیل,project-based,junior,true,12000000,20000000,681
+21930,توسعه‌دهنده موبایل,تبریز,project-based,junior,true,,,426
+21929,برنامه‌نویس Laravel,کرمان,full-time,senior,false,7000000,15000000,297
+21928,Software Engineer,تهران,full-time,junior,false,,,654
+21923,مشاور نرم‌افزار,تهران,full-time,senior,false,,,270
+21922,توسعه‌دهنده Front -End (آقا),تهران,full-time,senior,false,,,431
+21921,توسعه‌دهنده Back - End (آقا),تهران,full-time,senior,false,,,682
+21920,Flutter Developer,تهران,full-time,junior,false,,,340
+21918,Back-end Developer,تهران,full-time,junior,false,,,915
+21917,Front-end Developer,تهران,full-time,junior,false,,,804
+21916,توسعه‌دهنده Front-end ، Vue.js,تهران,full-time,senior,false,20000000,28000000,402
+21914,Full-stack JavaScript Developer,تهران,full-time,senior,false,,,278
+21913,برنامه‌نویس Front-end,قم,full-time,senior,false,,,256
+21912,کارشناس تحلیل رخدادهای امنیتی (SOC),تهران,full-time,junior,false,,,274
+21911,کارشناس مرکز عملیات امنیت (سطح 1),تهران,full-time,senior,false,,,301
+21910,کارشناس مرکز عملیات امنیت (سطح 2),تهران,full-time,senior,false,,,199
+21909,کارشناس تحلیل داده,تهران,full-time,junior,false,,,473
+21908,کارشناس تحلیل و طراحی نرم‌افزار,تهران,full-time,junior,false,,,202
+21899,توسعه‌دهنده Back-end، Laravel,تهران,full-time,junior,false,20000000,28000000,702
+21891,توسعه‌دهنده وب,تهران,full-time,junior,false,,,264
+21890,توسعه دهنده بک‌اند (Python),تهران,full-time,senior,false,,,900
+21884,Data Engineer,تهران,full-time,junior,false,,,765
+21881,DevOps Engineer,تهران,full-time,junior,false,,,452
+21880,برنامه‌نویس ++C,تهران,full-time,junior,false,,,485
+21879,Back-end Lead (Django),تهران,full-time,manager,false,,,677
+21878,برنامه‌نویس Front-end,تهران,full-time,senior,false,20000000,30000000,428
+21877,Junior Front-end Developer,تهران,full-time,junior,false,,,880
+21873,کارشناس راهبری و پشتیبانی سامانه,تهران,full-time,junior,false,,,301
+21867,کارشناس DevOps,تهران,full-time,senior,false,,,361
+21866,برنامه‌نویس دات نت,تهران,full-time,senior,false,,,339
+21865,برنامه‌نویس آندروید,تهران,full-time,senior,false,,,309
+21864,کارشناس مهندس داده,تهران,full-time,senior,false,,,572
+21863,کارشناس الکترونیک,پردیس,full-time,senior,false,,,228
+21855,توسعه‌دهنده Back-end,پردیس,full-time,senior,false,,,310
+21853,کارشناس امنیت شبکه,تهران,full-time,senior,false,,,319
+21852,توسعه‌دهنده Front-end,تهران,full-time,junior,false,,,917
+21849,مدیر فنی استارتاپ,تهران,full-time,manager,false,,,330
+21848,برنامه‌نویس وب,مشهد,full-time,junior,false,,,397
+21847,توسعه‌دهنده بک‌اند (.NET),مشهد,full-time,senior,false,,,305
+21846,توسعه‌دهنده Back-end,تهران,full-time,senior,false,,,320
+21845,کارشناس تست نفوذ,تهران,full-time,junior,false,,,322
+21842,Software Engineer,تهران,full-time,junior,false,,,576
+21841,کارشناس ارشد توسعه سیستم عامل,تهران,full-time,senior,false,,,283
+21840,Senior .NET Developer,تهران,full-time,senior,false,,,328
+21838,برنامه‌نویس #C,تهران,full-time,senior,true,,,436
+21837,توسعه‌دهنده بک‌ند (دورکاری),اهواز,full-time,junior,true,,,614
+21836,برنامه‌نویس پایتون (Odoo),کرج,full-time,senior,false,,,1011
+21831,توسعه‌دهنده Back-end,تهران,full-time,junior,true,10000000,15000000,1562
+21830,توسعه‌دهنده Back-end,تهران,full-time,junior,false,10000000,15000000,1156
+21827,توسعه‌دهنده موبایل (mobile),رشت,full-time,junior,true,,,378
+21826,توسعه‌دهنده بک اند (Back-end),رشت,full-time,junior,true,,,549
+21825,توسعه‌دهنده Front-end,تهران,full-time,senior,false,,,639
+21823,Senior Back-end PHP Developer,تهران,full-time,senior,false,,,269
+21822,توسعه‌دهنده انگولار (Angular),رشت,full-time,junior,true,,,304
+21821,Front-end Developer,تهران,full-time,senior,false,12000000,18000000,627
+21820,PHP - Laravel Back-end Developer,همدان,full-time,senior,true,,,415
+21819,توسعه‌دهنده #C و Back-end,تهران,full-time,junior,false,,,348
+21814,کارشناس پشتیبانی هاستینگ,اصفهان,full-time,junior,false,,,288
+21813,برنامه‌نویس پایتون,تهران,full-time,senior,false,25000000,35000000,639
+21812,توسعه‌دهنده Front-end,اصفهان,full-time,junior,false,,,611
+21810,Back-end Developer (Node.js),تهران,full-time,senior,false,,,354
+21808,توسعه‌دهنده Front-end (آقا-شیراز),شیراز,full-time,senior,false,15000000,25000000,526
+21803,کارشناس دواپس (DevOps),تهران,full-time,senior,false,25000000,35000000,424
+21802,کارشناس تست نرم‌افزار,تهران,full-time,senior,false,,,343
+21794,برنامه‌نویس ارشد دات‌نت 💎,تهران,full-time,senior,false,20000000,30000000,404
+21793,کارشناس فناوری اطلاعات,تهران,full-time,junior,false,,,295
+21791,Site Reliability Engineer - SnappBox,تهران,full-time,junior,false,,,529
+21790,برنامه‌نویس web GIS,تهران,full-time,junior,false,,,298
+21788,توسعه‌دهنده C#/WinForm,مشهد,full-time,junior,false,15000000,25000000,719
+21785,Financial Data Analyst,تهران,full-time,junior,false,,,1402
+21784,راهبر فنی (Lead),شیراز,full-time,manager,true,35000000,45000000,823
+21781,برنامه‌نویس ASP.NET Core فول استک,اصفهان,full-time,senior,false,,,260
+21779,توسعه‌دهنده Vue.js,تهران,full-time,junior,true,,,592
+21777,برنامه‌نویس Front-end,تهران,full-time,senior,false,,,1028
+21776,کارشناس برنامه‌نویس اندروید,تهران,full-time,junior,false,,,534
+21775,کارشناس تست و پشتیبانی نرم‌افزار,تهران,full-time,junior,false,,,459
+21774,کارشناس تحلیل داده و BI,تهران,full-time,junior,false,,,540
+21773,توسعه‌دهنده فرآیندهای تجاری,تهران,full-time,junior,false,,,200
+21771,مهندس رباتیک و هوش مصنوعی,تهران,full-time,senior,false,35000000,45000000,975
+21764,Front end React Developer,تهران,full-time,junior,false,,,1510
+21762,برنامه‌نویس Java,تهران,full-time,junior,false,,,446
+21758,توسعه‌دهنده C# - ASP.NET,یزد,full-time,junior,false,,,351
+21752,متخصص مهندسی داده,تهران,full-time,junior,false,,,851
+21751,تحلیلگر داده شبکه‌های اجتماعی,تهران,full-time,junior,false,20000000,21000000,2074
+21750,توسعه‌دهنده ASP.NET Core,تهران,full-time,junior,true,,,928
+21749,کارآموز ASP.NET Core,تهران,full-time,intern,true,,,790
+21748,Java Back-end Developer,تهران,full-time,senior,false,,,308
+21746,Senior PHP Developer (Laravel),تهران,full-time,senior,false,,,417
+21731,توسعه‌دهنده وردپرس,تهران,full-time,junior,false,,,328
